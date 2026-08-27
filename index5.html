@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+
+<meta charset="UTF-8">
+<title>Veículos</title>
+
+<script>
+    class Veiculo {
+        constructor(marca, modelo) {
+            this.marca = marca;
+            this.modelo = modelo;
+        }
+
+        ligar() {
+            console.log("Veículo ligado");
+        }
+    }
+    class Carro extends Veiculo {
+        acelerar() {
+            console.log("Carro acelerando");
+        }
+    }
+    class Moto extends Veiculo {
+        empinar() {
+            console.log("Moto empinando");
+        }
+    }
+    const carro = new Carro("Toyota", "Corolla");
+    carro.ligar();
+    carro.acelerar();
+    const moto = new Moto("Honda", "CG");
+    moto.ligar();
+    moto.empinar();
+</script>
+
+<body>
+
+</body>
+
+</html>

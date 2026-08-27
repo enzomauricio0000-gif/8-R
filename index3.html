@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Circulo</title>
+
+<script>
+    class FormaGeometrica {
+        calcularArea() {
+            return "Área não definida";
+        }
+    }
+
+    class Circulo extends FormaGeometrica {
+        constructor(raio) {
+            super();
+            this.raio = raio;
+        }
+
+        calcularArea() {
+            return Math.PI * this.raio * this.raio;
+        }
+    }
+
+    const circulo = new Circulo(5);
+
+    console.log(circulo.calcularArea());
+</script>
+<html>
+    <body>
+        
+    </body>
+</html>
+

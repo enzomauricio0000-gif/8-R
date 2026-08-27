@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<meta charset="UTF-8">
+<title>Conta Bancária</title>
+<script>
+    class ContaBancaria {
+        #saldo = 0;
+
+        depositar(valor) {
+            this.#saldo += valor;
+        }
+
+        sacar(valor) {
+            if (valor <= this.#saldo) {
+                this.#saldo -= valor;
+            } else {
+                console.log("Saldo insuficiente");
+            }
+        }
+
+        get saldo() {
+            return "R$ " + this.#saldo.toFixed(2);
+        }
+    }
+    const conta = new ContaBancaria();
+    conta.depositar(100);
+    console.log(conta.saldo);
+    conta.sacar(30);
+    console.log(conta.saldo);
+</script>
+
+<body>
+
+</body>
+
+</html>

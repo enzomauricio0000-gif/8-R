@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<meta charset="UTF-8">
+<title>Animais</title>
+
+<script>
+    class Animal {
+        constructor(nome) {
+            this.nome = nome;
+        }
+
+        emitirSom() {
+            console.log("Som do animal");
+        }
+    }
+
+    class Cachorro extends Animal {
+        emitirSom() {
+            console.log(this.nome + ": Au Au");
+        }
+    }
+
+    class Gato extends Animal {
+        emitirSom() {
+            console.log(this.nome + ": Miau");
+        }
+    }
+
+    class Passaro extends Animal {
+        emitirSom() {
+            console.log(this.nome + ": Piu Piu");
+        }
+    }
+
+    const cachorro = new Cachorro("Rex");
+    cachorro.emitirSom();
+    const gato = new Gato("Mimi");
+    gato.emitirSom();
+    const passaro = new Passaro("Piu");
+    passaro.emitirSom();
+</script>
+
+
+<body>
+
+</body>
+
+</html>

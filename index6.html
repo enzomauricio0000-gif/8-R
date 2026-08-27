@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<meta charset="UTF-8">
+<title>Usuário</title>
+
+<script>
+    class Usuario {
+        #email;
+        #senha;
+
+        constructor(email, senha) {
+            this.#email = email;
+            this.#senha = senha;
+        }
+
+        autenticar(email, senha) {
+            return this.#email === email && this.#senha === senha;
+        }
+    }
+    const usuario = new Usuario("teste@gmail.com", "1234");
+    console.log(usuario.autenticar("teste@gmail.com", "1234"));
+    console.log(usuario.autenticar("teste@gmail.com", "0000"));
+</script>
+<body>
+
+</body>
+</html>

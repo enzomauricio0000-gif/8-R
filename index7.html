@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+
+<meta charset="UTF-8">
+<title>Produtos</title>
+<script>
+    class Produto {
+        constructor(nome, preco) {
+            this.nome = nome;
+            this.preco = preco;
+        }
+        descrever() {
+            console.log(this.nome + " - R$ " + this.preco);
+        }
+    }
+    class ProdutoDigital extends Produto {
+        constructor(nome, preco, tamanhoMB) {
+            super(nome, preco);
+            this.tamanhoMB = tamanhoMB;
+        }
+        descrever() {
+            console.log(
+                this.nome + " - R$ " + this.preco +
+                " - " + this.tamanhoMB + "MB"
+            );
+        }
+    }
+    const produto = new ProdutoDigital("Jogo", 50, 2000);
+    produto.descrever();
+</script>
+
+<head>
+
+</head>
+
+<body>
+
+</body>
+
+</html>
